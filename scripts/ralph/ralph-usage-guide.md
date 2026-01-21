@@ -3,7 +3,6 @@ This ralph setup is based on https://x.com/ryancarson/status/2008548371712135632
 This is guide for human and AI agent should ignore this file.
 
 ### How It Works
-(Here's a complete GitHub repo for you to download and try.)
 A bash loop that:
 Pipes a prompt into your AI agent
 Agent picks the next story from prd.json
