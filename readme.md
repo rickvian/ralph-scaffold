@@ -1,3 +1,5 @@
+<img src="public/ralph-scaffolder.jpg" alt="Ralph Scaffolder" />
+
 This ralph scaffolding script helps you quickly setup RALPH workflow
 based on https://x.com/ryancarson/status/2008548371712135632
 
