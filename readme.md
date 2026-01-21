@@ -3,6 +3,15 @@
 This ralph scaffolding script helps you quickly setup RALPH workflow
 based on https://x.com/ryancarson/status/2008548371712135632
 
+
+To scaffold ralph, just run this script within your project
+```bin
+npx ralph-scaffold
+```
+
+----
+
+
 ### How It Works
 A bash loop that:
 Pipes a prompt into your AI agent
